@@ -1,0 +1,20 @@
+.banner {
+    background-color: rgb(242, 242, 242);
+    background-image: url("images/4-uwm-hero.jpg");
+    padding-bottom: 420px;
+    background-position: center bottom;
+    background-repeat:no-repeat;
+    margin:0;
+
+}
+
+
+.colophon {
+    background-color: rgb(255, 223, 141);
+    padding: 20px;
+}
+
+.header {
+    margin-top: 0;
+    padding-top: 20px;
+}
